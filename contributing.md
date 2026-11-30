@@ -190,7 +190,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Left 4 Dead 2 · Updated 2026-11-29 · Shared under the MIT License*
+*Left 4 Dead 2 · Updated 2026-11-30 · Shared under the MIT License*
 
 
-Updated 2026-11-29.
+Updated 2026-11-30.
